@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "30.11.2026 03:36",
-  "toplam_ilan": 31,
+  "son_guncelleme": "30.11.2026 12:17",
+  "toplam_ilan": 38,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,55 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı DPB845622 BALIKESİR",
+      "url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı DPB845621 İSTANBUL",
+      "url": "https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ REKTÖRLÜĞÜ Ankara Müzik ve Güzel Sanatlar Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı YOK853736 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2307985/kamu-akademik-personel-akademik-personel-alimlari-ankara%C2%A0muzik%C2%A0ve%C2%A0guzel%C2%A0sanatlar%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "HAKİMLER VE SAVCILAR KURULU Hakimler ve Savcılar Kurulu Personel Alım İlanı DPB845619 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2307876/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hakimler-ve-savcilar-kurulu-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "GELİR İDARESİ BAŞKANLIĞI Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı DPB845618 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "GELİR İDARESİ BAŞKANLIĞI Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı DPB845617 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2307847/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "GELİR İDARESİ BAŞKANLIĞI Gelir İdaresi Başkanlığı Sözleşmeli Tekniker Alım İlanı DPB845616 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2307846/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-tekniker-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.11.2026 12:16"
+    },
     {
       "kaynak": "Resmî Gazete",
       "baslik": "–– Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
