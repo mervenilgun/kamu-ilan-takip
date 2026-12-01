@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "01.12.2026 01:48",
-  "toplam_ilan": 40,
+  "son_guncelleme": "01.12.2026 14:24",
+  "toplam_ilan": 44,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,34 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ Bireysel Danışmanlık Hizmeti Alım İlanı ILN02607779 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "01.12.2026 14:24"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TÜRKİYE BİLİMLER AKADEMİSİ BŞK. (TÜBA) Türkiye Bilimler Akademisi Başkanlığı 2026 Yılı TÜBA Uzmanı Alım İlanı DPB845627 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "01.12.2026 14:24"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "MİLLİ EĞİTİM BAKANLIĞI Milli Eğitim Bakanlığı Sözleşmeli Eğitim Personeli Alım İlanı DPB845626 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2309334/kamu-akademik-personel-akademik-personel-alimlari-milli-egitim-bakanligi-sozlesmeli-egitim-personeli-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "01.12.2026 14:24"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı DPB845625 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "01.12.2026 14:24"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "TÜRASAŞ GENEL MÜDÜRLÜĞÜ TÜRASAŞ Genel Müdürlüğünden Daimi İşçi Alım İlanı DPB845624 ANKARA",
