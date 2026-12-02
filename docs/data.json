@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "01.12.2026 14:24",
-  "toplam_ilan": 44,
+  "son_guncelleme": "02.12.2026 12:15",
+  "toplam_ilan": 46,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,20 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ) Müfettiş Yardımcısı kadrosuna memur alınacaktır. ILN02608383 İSTANBUL",
+      "url": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-kadrosuna-memur-alinacaktir-",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "02.12.2026 12:15"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI Yurtdışı Türkler ve Akraba Topluluklar Başkanlığından Alan Uzmanı Alım İlanı DPB845628 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi%C2%A0turkler%C2%A0ve%C2%A0akraba%C2%A0topluluklar%C2%A0baskanligindan-alan-uzmani-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "02.12.2026 12:15"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ Bireysel Danışmanlık Hizmeti Alım İlanı ILN02607779 ANKARA",
