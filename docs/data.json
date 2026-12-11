@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "11.12.2026 05:16",
-  "toplam_ilan": 77,
+  "son_guncelleme": "11.12.2026 21:30",
+  "toplam_ilan": 81,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,34 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Sözleşmeli Alan Uzmanı Alım İlanı DPB845657 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "11.12.2026 21:30"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı DPB845656 İSTANBUL",
+      "url": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "11.12.2026 21:30"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ Hazine ve Maliye Bakanlığı Sınav Duyurusu DPB845654 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "11.12.2026 21:30"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı DPB845655 ÇANAKKALE",
+      "url": "https://www.ilan.gov.tr/ilan/2322487/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "11.12.2026 21:30"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "NÜKLEER DÜZENLEME KURUMU Nükleer Düzenleme Kurumundan Personel Alım İlanı DPB845653 ANKARA",
