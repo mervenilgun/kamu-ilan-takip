@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "15.12.2026 02:55",
-  "toplam_ilan": 88,
+  "son_guncelleme": "15.12.2026 20:51",
+  "toplam_ilan": 96,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,62 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "YÜKSEK İHTİSAS ÜNİVERSİTESİ REKTÖRLÜĞÜ Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı YOK853835 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326246/kamu-akademik-personel-akademik-personel-alimlari-yuksek%C2%A0ihtisas%C2%A0universitesi%C2%A0rektorlugunden-akademik-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı YOK853834 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326242/kamu-akademik-personel-akademik-personel-alimlari-orta%C2%A0dogu%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı YOK853833 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326223/kamu-akademik-personel-akademik-personel-alimlari-orta%C2%A0dogu%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı YOK853832 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326189/kamu-akademik-personel-akademik-personel-alimlari-orta%C2%A0dogu%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı DPB845668 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ADALET BAKANLIĞI Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı DPB845667 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı DPB845666 MARDİN",
+      "url": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ADALET BAKANLIĞI Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı DPB845665 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "15.12.2026 20:51"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ TCDD İşletmesi Genel Müdürlüğü Engelli ve Eski Hükümlü İşçi Alım İlanı DPB845664 ANKARA",
