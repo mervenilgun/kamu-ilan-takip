@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "16.12.2026 11:18",
-  "toplam_ilan": 97,
+  "son_guncelleme": "16.12.2026 22:03",
+  "toplam_ilan": 99,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,20 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru DPB845674 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "16.12.2026 22:03"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru DPB845673 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "16.12.2026 22:03"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı YOK853841 ANKARA",
