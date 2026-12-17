@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "17.12.2026 04:01",
-  "toplam_ilan": 99,
+  "son_guncelleme": "17.12.2026 09:56",
+  "toplam_ilan": 102,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,27 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı DPB845677 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "17.12.2026 09:56"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı DPB845676 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "17.12.2026 09:56"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı DPB845675 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "17.12.2026 09:56"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru DPB845674 ANKARA",
