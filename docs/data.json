@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "18.12.2026 04:54",
-  "toplam_ilan": 104,
+  "son_guncelleme": "18.12.2026 10:32",
+  "toplam_ilan": 108,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,34 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ADIYAMAN BELEDİYE BAŞKANLIĞI Adıyaman Belediye Başkanlığı Memur Alım İlanı DPB845681 ADIYAMAN",
+      "url": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "18.12.2026 10:32"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı DPB845680 MERSİN",
+      "url": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "18.12.2026 10:32"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ Gaziantep Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı YOK853853 GAZİANTEP",
+      "url": "https://www.ilan.gov.tr/ilan/2330438/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "18.12.2026 10:32"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ATILIM ÜNİVERSİTESİ REKTÖRLÜĞÜ Atılım Üniversitesi Öğretim Üyesi Alım İlanı YOK853852 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2330434/kamu-akademik-personel-akademik-personel-alimlari-atilim-universitesi-ogretim-uyesi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "18.12.2026 10:32"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı DPB845679 ANKARA",
