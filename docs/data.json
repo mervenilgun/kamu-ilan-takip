@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "21.12.2026 04:44",
-  "toplam_ilan": 110,
+  "son_guncelleme": "21.12.2026 11:08",
+  "toplam_ilan": 117,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,55 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı DPB845689 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd%C2%A0isletmesi%C2%A0genel%C2%A0mudurlugu-isci-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "KÜLTÜR VE TURİZM BAKANLIĞI DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden Sözleşmeli Personel Alım İlanı DPB845690 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0devlet%C2%A0tiyatrolari%C2%A0genel%C2%A0mudurlugunden-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı DPB845688 İSTANBUL",
+      "url": "https://www.ilan.gov.tr/ilan/2332288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi%C2%A0emniyeti%C2%A0genel%C2%A0mudurlugunden-daimi-isci-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI Konya Büyükşehir Belediye Başkanlığı Memur Alım İlanı DPB845686 KONYA",
+      "url": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "EMİRDAĞ BELEDİYE BAŞKANLIĞI Afyonkarahisar İli Emirdağ Belediye Başkanlığı Sözleşmeli Personel Alım İlanı DPB845685 AFYONKARAHİSAR",
+      "url": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı DPB845684 TRABZON",
+      "url": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "CUMHURBAŞKANLIĞI DEVLET ARŞİVLERİ BAŞKANLIĞI Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alacak DPB845683 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "21.12.2026 11:08"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "T.C. HAZİNE VE MALİYE BAKANLIĞI Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı DPB845682 ANKARA",
