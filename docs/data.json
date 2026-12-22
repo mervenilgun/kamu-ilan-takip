@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "22.12.2026 03:56",
-  "toplam_ilan": 119,
+  "son_guncelleme": "22.12.2026 10:12",
+  "toplam_ilan": 122,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,27 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "SAĞLIK BAKANLIĞI Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak DPB845696 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "22.12.2026 10:12"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "VAKIFLAR GENEL MÜDÜRLÜĞÜ Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı DPB845695 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "22.12.2026 10:12"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "VAKIFLAR GENEL MÜDÜRLÜĞÜ Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı DPB845694 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "22.12.2026 10:12"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "KADIKÖY BELEDİYESİ Kadıköy Belediye Başkanlığı Zabıta Memur Alım İlanı DPB845693 İSTANBUL",
