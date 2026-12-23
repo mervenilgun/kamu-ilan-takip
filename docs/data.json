@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "22.12.2026 23:57",
-  "toplam_ilan": 122,
+  "son_guncelleme": "23.12.2026 03:54",
+  "toplam_ilan": 123,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,13 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "Resmî Gazete",
+      "baslik": "–– 2872 Sayılı Çevre Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-5.htm",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "23.12.2026 03:54"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "SAĞLIK BAKANLIĞI Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak DPB845696 ANKARA",
