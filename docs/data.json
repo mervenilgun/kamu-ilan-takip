@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "23.12.2026 03:54",
-  "toplam_ilan": 123,
+  "son_guncelleme": "23.12.2026 09:47",
+  "toplam_ilan": 124,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,13 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı YOK853872 BALIKESİR",
+      "url": "https://www.ilan.gov.tr/ilan/2335309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-balikesir-universitesi-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "23.12.2026 09:47"
+    },
     {
       "kaynak": "Resmî Gazete",
       "baslik": "–– 2872 Sayılı Çevre Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
