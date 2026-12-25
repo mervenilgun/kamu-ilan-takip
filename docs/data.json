@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "25.12.2026 09:45",
-  "toplam_ilan": 135,
+  "son_guncelleme": "25.12.2026 17:27",
+  "toplam_ilan": 137,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,20 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ Şırnak Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı DPB845706 ŞIRNAK",
+      "url": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "25.12.2026 17:27"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "KÜLTÜR VE TURİZM BAKANLIĞI Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alım İlanı DPB845705 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2338511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "25.12.2026 17:27"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ) Devlet Hava Meydanları İşletmesi Trafik Kontrolörü Alım İlanı DPB845704 ANKARA",
