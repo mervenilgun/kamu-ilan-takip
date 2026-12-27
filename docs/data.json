@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "27.12.2026 21:40",
-  "toplam_ilan": 138,
+  "son_guncelleme": "28.12.2026 01:44",
+  "toplam_ilan": 140,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,20 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "Resmî Gazete",
+      "baslik": "–– Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-1.htm",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "28.12.2026 01:44"
+    },
+    {
+      "kaynak": "Resmî Gazete",
+      "baslik": "–– Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-2.htm",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "28.12.2026 01:44"
+    },
     {
       "kaynak": "Resmî Gazete",
       "baslik": "–– İzmir İlinde Yürütülecek Kentsel Dönüşüm Uygulamaları Kapsamında Yapım İçin Yardım Verilmesine İlişkin Karar (Karar Sayısı: 12170)",
