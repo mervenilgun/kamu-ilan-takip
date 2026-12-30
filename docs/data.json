@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "30.12.2026 10:31",
-  "toplam_ilan": 167,
+  "son_guncelleme": "30.12.2026 18:28",
+  "toplam_ilan": 169,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,20 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ REKTÖRLÜĞÜ Malatya Turgut Özal Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı DPB845731 MALATYA",
+      "url": "https://www.ilan.gov.tr/ilan/2344810/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-malatya-turgut-ozal-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.12.2026 18:28"
+    },
+    {
+      "kaynak": "İlan.gov.tr",
+      "baslik": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) Orta Doğu Teknik Üniversitesi Öğretim Üyesi Alım İlanı YOK854001 ANKARA",
+      "url": "https://www.ilan.gov.tr/ilan/2344524/kamu-akademik-personel-akademik-personel-alimlari-orta-dogu-teknik-universitesi-ogretim-uyesi-alim-ilani",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "30.12.2026 18:28"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "MİLLİ SAVUNMA BAKANLIĞI Milli Savunma Bakanlığı Uzman Yardımcısı Alım İlanı DPB845727 ANKARA",
