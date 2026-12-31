@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "31.12.2026 00:34",
-  "toplam_ilan": 169,
+  "son_guncelleme": "31.12.2026 05:03",
+  "toplam_ilan": 171,
   "aktif_anahtar_kelimeler": [
     "mühendis",
     "bilgisayar",
@@ -14,6 +14,20 @@
     "ankara"
   ],
   "ilanlar": [
+    {
+      "kaynak": "Resmî Gazete",
+      "baslik": "–– Türkiye Cumhuriyeti Adına 14 Aralık 2026 Tarihinde Ankara'da İmzalanan Ekli Türkiye Cumhuriyeti Hükümeti ve Avrupa Komisyonu Arasında Türkiye İçin 2025-2027 Çok Yıllı Programına Yönelik IPA III Finansman Anlaşmasının Onaylanması Hakkında Karar (Karar Sayısı: 12183)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-1.pdf",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "31.12.2026 05:03"
+    },
+    {
+      "kaynak": "Resmî Gazete",
+      "baslik": "–– Kuzey Kıbrıs Türk Cumhuriyeti’ne Yapılacak Yolculuklarda Verilecek Gündeliklere Dair Karar ile Yurtdışı Gündeliklerine Dair Karar (Karar Sayısı: 12196)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-14.pdf",
+      "not": "Anahtar kelime eşleşmesi",
+      "tarih": "31.12.2026 05:03"
+    },
     {
       "kaynak": "İlan.gov.tr",
       "baslik": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ REKTÖRLÜĞÜ Malatya Turgut Özal Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı DPB845731 MALATYA",
